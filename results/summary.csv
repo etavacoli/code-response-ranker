@@ -1,0 +1,11 @@
+task_id,winner,response_a_pass_rate,response_b_pass_rate,response_a_score,response_b_score
+binary_search,B,0.71,1.0,74.43,93.0
+flatten_list,B,0.6,1.0,67.0,93.0
+is_palindrome,B,0.5,1.0,60.5,93.0
+lru_cache,B,0.5,1.0,60.5,93.0
+merge_sorted_lists,B,0.83,1.0,82.16,93.0
+remove_duplicates,B,0.8,1.0,80.0,93.0
+reverse_words,B,0.6,1.0,67.0,93.0
+two_sum,B,0.4,1.0,54.0,93.0
+valid_parentheses,B,0.71,1.0,74.43,93.0
+word_frequency,B,0.6,1.0,67.0,93.0

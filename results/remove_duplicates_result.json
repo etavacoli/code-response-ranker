@@ -1,0 +1,168 @@
+{
+  "task_id": "remove_duplicates",
+  "title": "Remove Duplicates While Preserving Order",
+  "winner": "B",
+  "scores": {
+    "A": {
+      "correctness": 32.0,
+      "edge_cases": 20.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 80.0
+    },
+    "B": {
+      "correctness": 40.0,
+      "edge_cases": 25.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 93.0
+    }
+  },
+  "test_results": {
+    "A": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/remove_duplicates/response_a.py",
+      "passed": 4,
+      "total": 5,
+      "pass_rate": 0.8,
+      "test_results": [
+        {
+          "test_name": "basic duplicates",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "empty list",
+          "passed": true,
+          "expected": [],
+          "actual": [],
+          "error": null
+        },
+        {
+          "test_name": "all duplicates",
+          "passed": true,
+          "expected": [
+            5
+          ],
+          "actual": [
+            5
+          ],
+          "error": null
+        },
+        {
+          "test_name": "already unique",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "order matters",
+          "passed": false,
+          "expected": [
+            3,
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        }
+      ]
+    },
+    "B": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/remove_duplicates/response_b.py",
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "test_results": [
+        {
+          "test_name": "basic duplicates",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "empty list",
+          "passed": true,
+          "expected": [],
+          "actual": [],
+          "error": null
+        },
+        {
+          "test_name": "all duplicates",
+          "passed": true,
+          "expected": [
+            5
+          ],
+          "actual": [
+            5
+          ],
+          "error": null
+        },
+        {
+          "test_name": "already unique",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "order matters",
+          "passed": true,
+          "expected": [
+            3,
+            1,
+            2
+          ],
+          "actual": [
+            3,
+            1,
+            2
+          ],
+          "error": null
+        }
+      ]
+    }
+  },
+  "justification": "Response B is preferred (score 93.0 vs 80.0). Response A failed these test cases: ['order matters'], which indicates missed edge cases or an incorrect approach."
+}

@@ -1,0 +1,206 @@
+{
+  "task_id": "lru_cache",
+  "title": "LRU Cache",
+  "winner": "B",
+  "scores": {
+    "A": {
+      "correctness": 20.0,
+      "edge_cases": 12.5,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 60.5
+    },
+    "B": {
+      "correctness": 40.0,
+      "edge_cases": 25.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 93.0
+    }
+  },
+  "test_results": {
+    "A": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/lru_cache/response_a.py",
+      "passed": 2,
+      "total": 4,
+      "pass_rate": 0.5,
+      "test_results": [
+        {
+          "test_name": "standard eviction sequence",
+          "passed": false,
+          "expected": [
+            null,
+            null,
+            1,
+            null,
+            -1,
+            null,
+            -1,
+            3,
+            4
+          ],
+          "actual": [
+            null,
+            null,
+            1,
+            null,
+            2,
+            null,
+            -1,
+            3,
+            4
+          ],
+          "error": null
+        },
+        {
+          "test_name": "capacity one",
+          "passed": true,
+          "expected": [
+            null,
+            1,
+            null,
+            -1,
+            2
+          ],
+          "actual": [
+            null,
+            1,
+            null,
+            -1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "update keeps recency",
+          "passed": false,
+          "expected": [
+            null,
+            null,
+            null,
+            10,
+            2,
+            null,
+            -1,
+            3
+          ],
+          "actual": [
+            null,
+            null,
+            null,
+            10,
+            2,
+            null,
+            10,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "miss returns -1",
+          "passed": true,
+          "expected": [
+            -1
+          ],
+          "actual": [
+            -1
+          ],
+          "error": null
+        }
+      ]
+    },
+    "B": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/lru_cache/response_b.py",
+      "passed": 4,
+      "total": 4,
+      "pass_rate": 1.0,
+      "test_results": [
+        {
+          "test_name": "standard eviction sequence",
+          "passed": true,
+          "expected": [
+            null,
+            null,
+            1,
+            null,
+            -1,
+            null,
+            -1,
+            3,
+            4
+          ],
+          "actual": [
+            null,
+            null,
+            1,
+            null,
+            -1,
+            null,
+            -1,
+            3,
+            4
+          ],
+          "error": null
+        },
+        {
+          "test_name": "capacity one",
+          "passed": true,
+          "expected": [
+            null,
+            1,
+            null,
+            -1,
+            2
+          ],
+          "actual": [
+            null,
+            1,
+            null,
+            -1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "update keeps recency",
+          "passed": true,
+          "expected": [
+            null,
+            null,
+            null,
+            10,
+            2,
+            null,
+            -1,
+            3
+          ],
+          "actual": [
+            null,
+            null,
+            null,
+            10,
+            2,
+            null,
+            -1,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "miss returns -1",
+          "passed": true,
+          "expected": [
+            -1
+          ],
+          "actual": [
+            -1
+          ],
+          "error": null
+        }
+      ]
+    }
+  },
+  "justification": "Response B is preferred (score 93.0 vs 60.5). Response A failed these test cases: ['standard eviction sequence', 'update keeps recency'], which indicates missed edge cases or an incorrect approach."
+}

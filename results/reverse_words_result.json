@@ -1,0 +1,112 @@
+{
+  "task_id": "reverse_words",
+  "title": "Reverse Words In A String",
+  "winner": "B",
+  "scores": {
+    "A": {
+      "correctness": 24.0,
+      "edge_cases": 15.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 67.0
+    },
+    "B": {
+      "correctness": 40.0,
+      "edge_cases": 25.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 93.0
+    }
+  },
+  "test_results": {
+    "A": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/reverse_words/response_a.py",
+      "passed": 3,
+      "total": 5,
+      "pass_rate": 0.6,
+      "test_results": [
+        {
+          "test_name": "two words",
+          "passed": true,
+          "expected": "world hello",
+          "actual": "world hello",
+          "error": null
+        },
+        {
+          "test_name": "leading and trailing spaces",
+          "passed": false,
+          "expected": "blue is sky the",
+          "actual": "  blue is  sky the  ",
+          "error": null
+        },
+        {
+          "test_name": "single word",
+          "passed": true,
+          "expected": "single",
+          "actual": "single",
+          "error": null
+        },
+        {
+          "test_name": "empty string",
+          "passed": true,
+          "expected": "",
+          "actual": "",
+          "error": null
+        },
+        {
+          "test_name": "internal extra spaces",
+          "passed": false,
+          "expected": "example good a",
+          "actual": "example   good a",
+          "error": null
+        }
+      ]
+    },
+    "B": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/reverse_words/response_b.py",
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "test_results": [
+        {
+          "test_name": "two words",
+          "passed": true,
+          "expected": "world hello",
+          "actual": "world hello",
+          "error": null
+        },
+        {
+          "test_name": "leading and trailing spaces",
+          "passed": true,
+          "expected": "blue is sky the",
+          "actual": "blue is sky the",
+          "error": null
+        },
+        {
+          "test_name": "single word",
+          "passed": true,
+          "expected": "single",
+          "actual": "single",
+          "error": null
+        },
+        {
+          "test_name": "empty string",
+          "passed": true,
+          "expected": "",
+          "actual": "",
+          "error": null
+        },
+        {
+          "test_name": "internal extra spaces",
+          "passed": true,
+          "expected": "example good a",
+          "actual": "example good a",
+          "error": null
+        }
+      ]
+    }
+  },
+  "justification": "Response B is preferred (score 93.0 vs 67.0). Response A failed these test cases: ['leading and trailing spaces', 'internal extra spaces'], which indicates missed edge cases or an incorrect approach."
+}

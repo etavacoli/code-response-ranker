@@ -1,0 +1,140 @@
+{
+  "task_id": "valid_parentheses",
+  "title": "Valid Parentheses",
+  "winner": "B",
+  "scores": {
+    "A": {
+      "correctness": 28.57,
+      "edge_cases": 17.86,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 74.43
+    },
+    "B": {
+      "correctness": 40.0,
+      "edge_cases": 25.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 93.0
+    }
+  },
+  "test_results": {
+    "A": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/valid_parentheses/response_a.py",
+      "passed": 5,
+      "total": 7,
+      "pass_rate": 0.7142857142857143,
+      "test_results": [
+        {
+          "test_name": "simple valid",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "multiple valid",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "nested valid",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "wrong order",
+          "passed": false,
+          "expected": false,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "unclosed opening",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "starts with closing",
+          "passed": false,
+          "expected": false,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "empty string",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        }
+      ]
+    },
+    "B": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/valid_parentheses/response_b.py",
+      "passed": 7,
+      "total": 7,
+      "pass_rate": 1.0,
+      "test_results": [
+        {
+          "test_name": "simple valid",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "multiple valid",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "nested valid",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "wrong order",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "unclosed opening",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "starts with closing",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "empty string",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        }
+      ]
+    }
+  },
+  "justification": "Response B is preferred (score 93.0 vs 74.43). Response A failed these test cases: ['wrong order', 'starts with closing'], which indicates missed edge cases or an incorrect approach."
+}

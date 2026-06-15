@@ -1,0 +1,220 @@
+{
+  "task_id": "merge_sorted_lists",
+  "title": "Merge Two Sorted Lists",
+  "winner": "B",
+  "scores": {
+    "A": {
+      "correctness": 33.33,
+      "edge_cases": 20.83,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 82.16
+    },
+    "B": {
+      "correctness": 40.0,
+      "edge_cases": 25.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 93.0
+    }
+  },
+  "test_results": {
+    "A": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/merge_sorted_lists/response_a.py",
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334,
+      "test_results": [
+        {
+          "test_name": "interleaved",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "error": null
+        },
+        {
+          "test_name": "first empty",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "second empty",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "both empty",
+          "passed": true,
+          "expected": [],
+          "actual": [],
+          "error": null
+        },
+        {
+          "test_name": "keeps duplicates",
+          "passed": false,
+          "expected": [
+            1,
+            1,
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "single each",
+          "passed": true,
+          "expected": [
+            1,
+            5
+          ],
+          "actual": [
+            1,
+            5
+          ],
+          "error": null
+        }
+      ]
+    },
+    "B": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/merge_sorted_lists/response_b.py",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0,
+      "test_results": [
+        {
+          "test_name": "interleaved",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "error": null
+        },
+        {
+          "test_name": "first empty",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "second empty",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "both empty",
+          "passed": true,
+          "expected": [],
+          "actual": [],
+          "error": null
+        },
+        {
+          "test_name": "keeps duplicates",
+          "passed": true,
+          "expected": [
+            1,
+            1,
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            1,
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "single each",
+          "passed": true,
+          "expected": [
+            1,
+            5
+          ],
+          "actual": [
+            1,
+            5
+          ],
+          "error": null
+        }
+      ]
+    }
+  },
+  "justification": "Response B is preferred (score 93.0 vs 82.16). Response A failed these test cases: ['keeps duplicates'], which indicates missed edge cases or an incorrect approach."
+}

@@ -1,0 +1,172 @@
+{
+  "task_id": "two_sum",
+  "title": "Two Sum",
+  "winner": "B",
+  "scores": {
+    "A": {
+      "correctness": 16.0,
+      "edge_cases": 10.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 54.0
+    },
+    "B": {
+      "correctness": 40.0,
+      "edge_cases": 25.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 93.0
+    }
+  },
+  "test_results": {
+    "A": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/two_sum/response_a.py",
+      "passed": 2,
+      "total": 5,
+      "pass_rate": 0.4,
+      "test_results": [
+        {
+          "test_name": "basic",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "middle pair",
+          "passed": false,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicate values",
+          "passed": false,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "error": null
+        },
+        {
+          "test_name": "last two",
+          "passed": true,
+          "expected": [
+            2,
+            3
+          ],
+          "actual": [
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "zeros at ends",
+          "passed": false,
+          "expected": [
+            0,
+            3
+          ],
+          "actual": [
+            0,
+            0
+          ],
+          "error": null
+        }
+      ]
+    },
+    "B": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/two_sum/response_b.py",
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "test_results": [
+        {
+          "test_name": "basic",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "middle pair",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicate values",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "last two",
+          "passed": true,
+          "expected": [
+            2,
+            3
+          ],
+          "actual": [
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "zeros at ends",
+          "passed": true,
+          "expected": [
+            0,
+            3
+          ],
+          "actual": [
+            0,
+            3
+          ],
+          "error": null
+        }
+      ]
+    }
+  },
+  "justification": "Response B is preferred (score 93.0 vs 54.0). Response A failed these test cases: ['middle pair', 'duplicate values', 'zeros at ends'], which indicates missed edge cases or an incorrect approach."
+}

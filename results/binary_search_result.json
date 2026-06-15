@@ -1,0 +1,140 @@
+{
+  "task_id": "binary_search",
+  "title": "Binary Search",
+  "winner": "B",
+  "scores": {
+    "A": {
+      "correctness": 28.57,
+      "edge_cases": 17.86,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 74.43
+    },
+    "B": {
+      "correctness": 40.0,
+      "edge_cases": 25.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 93.0
+    }
+  },
+  "test_results": {
+    "A": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/binary_search/response_a.py",
+      "passed": 5,
+      "total": 7,
+      "pass_rate": 0.7142857142857143,
+      "test_results": [
+        {
+          "test_name": "middle element",
+          "passed": true,
+          "expected": 2,
+          "actual": 2,
+          "error": null
+        },
+        {
+          "test_name": "first element",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "last element",
+          "passed": false,
+          "expected": 4,
+          "actual": -1,
+          "error": null
+        },
+        {
+          "test_name": "not found",
+          "passed": true,
+          "expected": -1,
+          "actual": -1,
+          "error": null
+        },
+        {
+          "test_name": "empty list",
+          "passed": true,
+          "expected": -1,
+          "actual": -1,
+          "error": null
+        },
+        {
+          "test_name": "single found",
+          "passed": false,
+          "expected": 0,
+          "actual": -1,
+          "error": null
+        },
+        {
+          "test_name": "single not found",
+          "passed": true,
+          "expected": -1,
+          "actual": -1,
+          "error": null
+        }
+      ]
+    },
+    "B": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/binary_search/response_b.py",
+      "passed": 7,
+      "total": 7,
+      "pass_rate": 1.0,
+      "test_results": [
+        {
+          "test_name": "middle element",
+          "passed": true,
+          "expected": 2,
+          "actual": 2,
+          "error": null
+        },
+        {
+          "test_name": "first element",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "last element",
+          "passed": true,
+          "expected": 4,
+          "actual": 4,
+          "error": null
+        },
+        {
+          "test_name": "not found",
+          "passed": true,
+          "expected": -1,
+          "actual": -1,
+          "error": null
+        },
+        {
+          "test_name": "empty list",
+          "passed": true,
+          "expected": -1,
+          "actual": -1,
+          "error": null
+        },
+        {
+          "test_name": "single found",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "single not found",
+          "passed": true,
+          "expected": -1,
+          "actual": -1,
+          "error": null
+        }
+      ]
+    }
+  },
+  "justification": "Response B is preferred (score 93.0 vs 74.43). Response A failed these test cases: ['last element', 'single found'], which indicates missed edge cases or an incorrect approach."
+}

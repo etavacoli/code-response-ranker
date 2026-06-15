@@ -1,0 +1,202 @@
+{
+  "task_id": "flatten_list",
+  "title": "Flatten A Nested List",
+  "winner": "B",
+  "scores": {
+    "A": {
+      "correctness": 24.0,
+      "edge_cases": 15.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 67.0
+    },
+    "B": {
+      "correctness": 40.0,
+      "edge_cases": 25.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 93.0
+    }
+  },
+  "test_results": {
+    "A": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/flatten_list/response_a.py",
+      "passed": 3,
+      "total": 5,
+      "pass_rate": 0.6,
+      "test_results": [
+        {
+          "test_name": "right-leaning deep nesting",
+          "passed": false,
+          "expected": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "actual": [
+            1,
+            2,
+            [
+              3,
+              [
+                4
+              ]
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "two shallow groups",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "actual": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "error": null
+        },
+        {
+          "test_name": "empty list",
+          "passed": true,
+          "expected": [],
+          "actual": [],
+          "error": null
+        },
+        {
+          "test_name": "already flat",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed depth",
+          "passed": false,
+          "expected": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual": [
+            1,
+            2,
+            3,
+            4,
+            [
+              5,
+              6
+            ]
+          ],
+          "error": null
+        }
+      ]
+    },
+    "B": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/flatten_list/response_b.py",
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "test_results": [
+        {
+          "test_name": "right-leaning deep nesting",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "actual": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "error": null
+        },
+        {
+          "test_name": "two shallow groups",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "actual": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "error": null
+        },
+        {
+          "test_name": "empty list",
+          "passed": true,
+          "expected": [],
+          "actual": [],
+          "error": null
+        },
+        {
+          "test_name": "already flat",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3
+          ],
+          "actual": [
+            1,
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed depth",
+          "passed": true,
+          "expected": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "actual": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "error": null
+        }
+      ]
+    }
+  },
+  "justification": "Response B is preferred (score 93.0 vs 67.0). Response A failed these test cases: ['right-leaning deep nesting', 'mixed depth'], which indicates missed edge cases or an incorrect approach."
+}

@@ -1,0 +1,161 @@
+{
+  "task_id": "word_frequency",
+  "title": "Word Frequency Count",
+  "winner": "B",
+  "scores": {
+    "A": {
+      "correctness": 24.0,
+      "edge_cases": 15.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 67.0
+    },
+    "B": {
+      "correctness": 40.0,
+      "edge_cases": 25.0,
+      "instruction_following": 12,
+      "code_quality": 8,
+      "explanation_quality": 8,
+      "total_score": 93.0
+    }
+  },
+  "test_results": {
+    "A": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/word_frequency/response_a.py",
+      "passed": 3,
+      "total": 5,
+      "pass_rate": 0.6,
+      "test_results": [
+        {
+          "test_name": "case folding",
+          "passed": true,
+          "expected": {
+            "hello": 2,
+            "world": 1
+          },
+          "actual": {
+            "hello": 2,
+            "world": 1
+          },
+          "error": null
+        },
+        {
+          "test_name": "strip punctuation",
+          "passed": false,
+          "expected": {
+            "the": 2,
+            "cat": 1,
+            "dog": 1
+          },
+          "actual": {
+            "the": 2,
+            "cat,": 1,
+            "dog.": 1
+          },
+          "error": null
+        },
+        {
+          "test_name": "empty string",
+          "passed": true,
+          "expected": {},
+          "actual": {},
+          "error": null
+        },
+        {
+          "test_name": "all same word",
+          "passed": true,
+          "expected": {
+            "one": 3
+          },
+          "actual": {
+            "one": 3
+          },
+          "error": null
+        },
+        {
+          "test_name": "trailing punctuation",
+          "passed": false,
+          "expected": {
+            "wait": 2,
+            "what": 1
+          },
+          "actual": {
+            "wait...": 1,
+            "what?": 1,
+            "wait!": 1
+          },
+          "error": null
+        }
+      ]
+    },
+    "B": {
+      "response_path": "/Users/eamontavacoli/code-response-ranker/data/responses/word_frequency/response_b.py",
+      "passed": 5,
+      "total": 5,
+      "pass_rate": 1.0,
+      "test_results": [
+        {
+          "test_name": "case folding",
+          "passed": true,
+          "expected": {
+            "hello": 2,
+            "world": 1
+          },
+          "actual": {
+            "hello": 2,
+            "world": 1
+          },
+          "error": null
+        },
+        {
+          "test_name": "strip punctuation",
+          "passed": true,
+          "expected": {
+            "the": 2,
+            "cat": 1,
+            "dog": 1
+          },
+          "actual": {
+            "the": 2,
+            "cat": 1,
+            "dog": 1
+          },
+          "error": null
+        },
+        {
+          "test_name": "empty string",
+          "passed": true,
+          "expected": {},
+          "actual": {},
+          "error": null
+        },
+        {
+          "test_name": "all same word",
+          "passed": true,
+          "expected": {
+            "one": 3
+          },
+          "actual": {
+            "one": 3
+          },
+          "error": null
+        },
+        {
+          "test_name": "trailing punctuation",
+          "passed": true,
+          "expected": {
+            "wait": 2,
+            "what": 1
+          },
+          "actual": {
+            "wait": 2,
+            "what": 1
+          },
+          "error": null
+        }
+      ]
+    }
+  },
+  "justification": "Response B is preferred (score 93.0 vs 67.0). Response A failed these test cases: ['strip punctuation', 'trailing punctuation'], which indicates missed edge cases or an incorrect approach."
+}
