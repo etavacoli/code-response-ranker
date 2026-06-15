@@ -1,0 +1,22 @@
+{
+  "task_id": "two_sum",
+  "title": "Two Sum",
+  "entry_point": "two_sum",
+  "prompt": "Write a function two_sum(nums, target) that returns the indices of two distinct numbers that add up to target. You may assume exactly one solution exists, and you may not use the same element twice. Return the indices in ascending order.",
+  "difficulty": "easy",
+  "concepts": ["hash maps", "arrays", "distinct indices"],
+  "test_cases": [
+    {"name": "basic", "input": [[2, 7, 11, 15], 9], "expected": [0, 1]},
+    {"name": "middle pair", "input": [[3, 2, 4], 6], "expected": [1, 2]},
+    {"name": "duplicate values", "input": [[3, 3], 6], "expected": [0, 1]},
+    {"name": "last two", "input": [[1, 2, 3, 4], 7], "expected": [2, 3]},
+    {"name": "zeros at ends", "input": [[0, 4, 3, 0], 0], "expected": [0, 3]}
+  ],
+  "rubric": {
+    "correctness": 40,
+    "edge_cases": 25,
+    "instruction_following": 15,
+    "code_quality": 10,
+    "explanation_quality": 10
+  }
+}

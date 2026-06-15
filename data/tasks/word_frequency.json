@@ -1,0 +1,22 @@
+{
+  "task_id": "word_frequency",
+  "title": "Word Frequency Count",
+  "entry_point": "word_frequency",
+  "prompt": "Write a function word_frequency(text) that returns a dictionary mapping each lowercase word to the number of times it appears, ignoring punctuation. A word is a run of letters and digits.",
+  "difficulty": "easy",
+  "concepts": ["dictionaries", "strings", "normalization", "punctuation"],
+  "test_cases": [
+    {"name": "case folding", "input": ["Hello hello world"], "expected": {"hello": 2, "world": 1}},
+    {"name": "strip punctuation", "input": ["The cat, the dog."], "expected": {"the": 2, "cat": 1, "dog": 1}},
+    {"name": "empty string", "input": [""], "expected": {}},
+    {"name": "all same word", "input": ["One one ONE"], "expected": {"one": 3}},
+    {"name": "trailing punctuation", "input": ["Wait... what? Wait!"], "expected": {"wait": 2, "what": 1}}
+  ],
+  "rubric": {
+    "correctness": 40,
+    "edge_cases": 25,
+    "instruction_following": 15,
+    "code_quality": 10,
+    "explanation_quality": 10
+  }
+}

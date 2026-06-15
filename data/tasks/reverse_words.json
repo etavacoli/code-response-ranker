@@ -1,0 +1,22 @@
+{
+  "task_id": "reverse_words",
+  "title": "Reverse Words In A String",
+  "entry_point": "reverse_words",
+  "prompt": "Write a function reverse_words(s) that reverses the order of the words in s and collapses any extra whitespace, returning the words separated by single spaces with no leading or trailing spaces.",
+  "difficulty": "easy",
+  "concepts": ["strings", "tokenizing", "whitespace handling"],
+  "test_cases": [
+    {"name": "two words", "input": ["hello world"], "expected": "world hello"},
+    {"name": "leading and trailing spaces", "input": ["  the sky  is blue  "], "expected": "blue is sky the"},
+    {"name": "single word", "input": ["single"], "expected": "single"},
+    {"name": "empty string", "input": [""], "expected": ""},
+    {"name": "internal extra spaces", "input": ["a good   example"], "expected": "example good a"}
+  ],
+  "rubric": {
+    "correctness": 40,
+    "edge_cases": 25,
+    "instruction_following": 15,
+    "code_quality": 10,
+    "explanation_quality": 10
+  }
+}

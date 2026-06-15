@@ -1,0 +1,22 @@
+{
+  "task_id": "flatten_list",
+  "title": "Flatten A Nested List",
+  "entry_point": "flatten",
+  "prompt": "Write a function flatten(lst) that flattens a nested list of integers of arbitrary depth into a single flat list, preserving left-to-right order.",
+  "difficulty": "medium",
+  "concepts": ["recursion", "nested structures", "arbitrary depth"],
+  "test_cases": [
+    {"name": "right-leaning deep nesting", "input": [[1, [2, [3, [4]]]]], "expected": [1, 2, 3, 4]},
+    {"name": "two shallow groups", "input": [[[1, 2], [3, 4]]], "expected": [1, 2, 3, 4]},
+    {"name": "empty list", "input": [[]], "expected": []},
+    {"name": "already flat", "input": [[1, 2, 3]], "expected": [1, 2, 3]},
+    {"name": "mixed depth", "input": [[1, [2, 3], [4, [5, 6]]]], "expected": [1, 2, 3, 4, 5, 6]}
+  ],
+  "rubric": {
+    "correctness": 40,
+    "edge_cases": 25,
+    "instruction_following": 15,
+    "code_quality": 10,
+    "explanation_quality": 10
+  }
+}
