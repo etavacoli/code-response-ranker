@@ -1,0 +1,22 @@
+{
+  "task_id": "remove_duplicates",
+  "title": "Remove Duplicates While Preserving Order",
+  "entry_point": "remove_duplicates",
+  "prompt": "Write a function remove_duplicates(nums) that removes duplicate values from a list while preserving the original order of first occurrence.",
+  "difficulty": "easy",
+  "concepts": ["lists", "sets", "order preservation", "edge cases"],
+  "test_cases": [
+    {"name": "basic duplicates", "input": [[1, 2, 1, 3, 2]], "expected": [1, 2, 3]},
+    {"name": "empty list", "input": [[]], "expected": []},
+    {"name": "all duplicates", "input": [[5, 5, 5, 5]], "expected": [5]},
+    {"name": "already unique", "input": [[1, 2, 3]], "expected": [1, 2, 3]},
+    {"name": "order matters", "input": [[3, 1, 3, 2, 1]], "expected": [3, 1, 2]}
+  ],
+  "rubric": {
+    "correctness": 40,
+    "edge_cases": 25,
+    "instruction_following": 15,
+    "code_quality": 10,
+    "explanation_quality": 10
+  }
+}
