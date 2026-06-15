@@ -1,0 +1,4 @@
+# The core benchmark runs on the Python standard library only.
+# These are optional and used only for nicer reporting / analysis.
+rich
+pandas
