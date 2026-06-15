@@ -1,0 +1,24 @@
+{
+  "task_id": "valid_parentheses",
+  "title": "Valid Parentheses",
+  "entry_point": "is_valid_parentheses",
+  "prompt": "Write a function is_valid_parentheses(s) that returns True if every opening bracket has a matching closing bracket in the correct order. Support (), [], and {}.",
+  "difficulty": "easy",
+  "concepts": ["stacks", "strings", "edge cases"],
+  "test_cases": [
+    {"name": "simple valid", "input": ["()"], "expected": true},
+    {"name": "multiple valid", "input": ["()[]{}"], "expected": true},
+    {"name": "nested valid", "input": ["({[]})"], "expected": true},
+    {"name": "wrong order", "input": ["([)]"], "expected": false},
+    {"name": "unclosed opening", "input": ["((("], "expected": false},
+    {"name": "starts with closing", "input": [")("], "expected": false},
+    {"name": "empty string", "input": [""], "expected": true}
+  ],
+  "rubric": {
+    "correctness": 40,
+    "edge_cases": 25,
+    "instruction_following": 15,
+    "code_quality": 10,
+    "explanation_quality": 10
+  }
+}
